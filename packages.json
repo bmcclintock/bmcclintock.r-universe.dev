@@ -7,5 +7,9 @@
     {
         "package": "multimark",
         "url": "https://github.com/bmcclintock/multimark"
+    },
+    {
+        "package": "langevinSSM",
+        "url": "https://github.com/bmcclintock/langevinSSM"
     }
 ]
