@@ -11,5 +11,9 @@
     {
         "package": "langevinSSM",
         "url": "https://github.com/bmcclintock/langevinSSM"
+    },
+    {
+        "package": "pathroutr",
+        "url": "https://github.com/jmlondon/pathroutr"
     }
 ]
